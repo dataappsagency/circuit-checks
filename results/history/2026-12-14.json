@@ -1,0 +1,738 @@
+{
+  "generated_at": "2026-12-14T22:02:21Z",
+  "runs": [
+    {
+      "pair": "crewai-ollama",
+      "a": "t-gh-crewaiinc-crewai",
+      "b": "t-gh-ollama-ollama",
+      "type": "sdk",
+      "what": "A one-agent CrewAI crew completes a task on a local Ollama model",
+      "started_at": "2026-12-14T21:58:31+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "crew replied: ready",
+      "ok": true,
+      "versions": {
+        "crewai": "1.15.52"
+      },
+      "seconds": 33.5,
+      "finished_at": "2026-12-14T21:59:04+00:00"
+    },
+    {
+      "pair": "haystack-chroma",
+      "a": "t-gh-deepset-ai-haystack",
+      "b": "t-gh-chroma-core-chroma",
+      "type": "sdk",
+      "what": "Haystack writes documents to a Chroma document store and counts them back",
+      "started_at": "2026-12-14T21:58:27+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 1 document to Chroma, counted it back",
+      "ok": true,
+      "versions": {
+        "haystack-ai": "3.6.0",
+        "chroma-haystack": "5.1.3"
+      },
+      "seconds": 34.8,
+      "finished_at": "2026-12-14T21:59:02+00:00"
+    },
+    {
+      "pair": "haystack-ollama",
+      "a": "t-gh-deepset-ai-haystack",
+      "b": "t-gh-ollama-ollama",
+      "type": "sdk",
+      "what": "Haystack's OllamaChatGenerator answers a prompt",
+      "started_at": "2026-12-14T22:01:13+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: Ready, I'll ready to assist. How can",
+      "ok": true,
+      "versions": {
+        "haystack-ai": "3.6.0",
+        "ollama-haystack": "7.2.3"
+      },
+      "seconds": 11.2,
+      "finished_at": "2026-12-14T22:01:24+00:00"
+    },
+    {
+      "pair": "haystack-qdrant",
+      "a": "t-gh-deepset-ai-haystack",
+      "b": "t-gh-qdrant-qdrant",
+      "type": "sdk",
+      "what": "Haystack writes documents to a Qdrant document store and reads them back",
+      "started_at": "2026-12-14T21:58:58+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 1 document, counted it back",
+      "ok": true,
+      "versions": {
+        "haystack-ai": "3.6.0",
+        "qdrant-haystack": "15.0.1"
+      },
+      "seconds": 17.0,
+      "finished_at": "2026-12-14T21:59:15+00:00"
+    },
+    {
+      "pair": "instructor-ollama",
+      "a": "t-gh-567-labs-instructor",
+      "b": "t-gh-ollama-ollama",
+      "type": "rest-api",
+      "what": "Instructor gets a validated structured object from a local Ollama model",
+      "started_at": "2026-12-14T21:58:32+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "structured reply: City(name='Paris')",
+      "ok": true,
+      "versions": {
+        "instructor": "1.18.0",
+        "openai": "3.69.0"
+      },
+      "seconds": 14.1,
+      "finished_at": "2026-12-14T21:58:46+00:00"
+    },
+    {
+      "pair": "keras-pytorch",
+      "a": "t-gh-keras-team-keras",
+      "b": "t-gh-pytorch-pytorch",
+      "type": "native-connector",
+      "what": "Keras trains a small model on its PyTorch backend",
+      "started_at": "2026-12-14T22:00:28+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "trained 2 epochs on the torch backend",
+      "ok": true,
+      "versions": {
+        "keras": "3.16.0",
+        "torch": "2.15.0+cpu",
+        "torchvision": "0.29.2+cpu"
+      },
+      "seconds": 27.8,
+      "finished_at": "2026-12-14T22:00:56+00:00"
+    },
+    {
+      "pair": "keras-tensorflow",
+      "a": "t-gh-keras-team-keras",
+      "b": "t-gh-tensorflow-tensorflow",
+      "type": "native-connector",
+      "what": "Keras trains a small model on its TensorFlow backend",
+      "started_at": "2026-12-14T22:00:52+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "trained 2 epochs on the tensorflow backend",
+      "ok": true,
+      "versions": {
+        "tensorflow": "2.22.0"
+      },
+      "seconds": 25.8,
+      "finished_at": "2026-12-14T22:01:18+00:00"
+    },
+    {
+      "pair": "langchain-chroma",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-chroma-core-chroma",
+      "type": "sdk",
+      "what": "LangChain writes vectors to Chroma and searches them back",
+      "started_at": "2026-12-14T21:58:54+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 2 vectors to Chroma, found the right one",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-chroma": "1.2.0"
+      },
+      "seconds": 30.9,
+      "finished_at": "2026-12-14T21:59:25+00:00"
+    },
+    {
+      "pair": "langchain-docling",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-docling-project-docling",
+      "type": "sdk",
+      "what": "LangChain's DoclingLoader converts a document into LangChain documents",
+      "started_at": "2026-12-14T22:01:03+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "converted a document into 1 LangChain document(s)",
+      "ok": true,
+      "versions": {
+        "langchain-docling": "3.0.0",
+        "beautifulsoup4": "4.15.0"
+      },
+      "seconds": 36.2,
+      "finished_at": "2026-12-14T22:01:39+00:00"
+    },
+    {
+      "pair": "langchain-lancedb",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-lancedb-lancedb",
+      "type": "sdk",
+      "what": "LangChain writes vectors to LanceDB and searches them back",
+      "started_at": "2026-12-14T22:00:28+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 2 vectors to LanceDB, found the right one",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-community": "0.4.2",
+        "lancedb": "0.42.1"
+      },
+      "seconds": 17.9,
+      "finished_at": "2026-12-14T22:00:46+00:00"
+    },
+    {
+      "pair": "langchain-litellm",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-berriai-litellm",
+      "type": "sdk",
+      "what": "LangChain's ChatLiteLLM routes a prompt through LiteLLM to a local model",
+      "started_at": "2026-12-14T22:00:31+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: ready.",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-litellm": "0.12.0"
+      },
+      "seconds": 31.2,
+      "finished_at": "2026-12-14T22:01:02+00:00"
+    },
+    {
+      "pair": "langchain-mcp",
+      "a": "t-gh-langchain-ai-langchain-mcp-adapters",
+      "b": "t-gh-modelcontextprotocol-python-sdk",
+      "type": "mcp-server",
+      "what": "LangChain's MCP adapters load and call a tool from an MCP server built with the official Python SDK",
+      "started_at": "2026-12-14T21:58:56+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "LangChain loaded and called a tool from an MCP server (2+3=5)",
+      "ok": true,
+      "versions": {
+        "langchain-mcp-adapters": "0.3.2",
+        "mcp": "1.30.0"
+      },
+      "seconds": 11.4,
+      "finished_at": "2026-12-14T21:59:08+00:00"
+    },
+    {
+      "pair": "langchain-milvus",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-milvus-io-milvus",
+      "type": "sdk",
+      "what": "LangChain writes vectors to Milvus (Lite) and searches them back",
+      "started_at": "2026-12-14T22:00:47+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 2 vectors to Milvus Lite, found the right one",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-milvus": "0.4.0",
+        "pymilvus": "3.0.4"
+      },
+      "seconds": 20.9,
+      "finished_at": "2026-12-14T22:01:08+00:00"
+    },
+    {
+      "pair": "langchain-ollama",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-ollama-ollama",
+      "type": "sdk",
+      "what": "LangChain's ChatOllama gets an answer from a local Ollama model",
+      "started_at": "2026-12-14T21:58:57+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: ready. Ready to assist you with any questions or",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-ollama": "1.2.0"
+      },
+      "seconds": 8.2,
+      "finished_at": "2026-12-14T21:59:06+00:00"
+    },
+    {
+      "pair": "langchain-pgvector",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-pgvector",
+      "type": "sdk",
+      "what": "LangChain's PGVector store writes and searches vectors in Postgres",
+      "started_at": "2026-12-14T21:58:55+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 2 vectors with PGVector, found the right one",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-postgres": "0.0.19",
+        "psycopg": "3.3.10"
+      },
+      "seconds": 11.4,
+      "finished_at": "2026-12-14T21:59:07+00:00"
+    },
+    {
+      "pair": "langchain-qdrant",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-qdrant-qdrant",
+      "type": "sdk",
+      "what": "LangChain writes vectors to Qdrant and searches them back",
+      "started_at": "2026-12-14T22:00:37+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 2 vectors, found the right one",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-qdrant": "1.2.0",
+        "qdrant-client": "1.15.1"
+      },
+      "seconds": 11.4,
+      "finished_at": "2026-12-14T22:00:48+00:00"
+    },
+    {
+      "pair": "langchain-redis",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-redis-redis",
+      "type": "sdk",
+      "what": "LangChain's RedisVectorStore writes and searches vectors in Redis",
+      "started_at": "2026-12-14T22:00:39+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "wrote 2 vectors to Redis, found the right one",
+      "ok": true,
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-redis": "0.3.1"
+      },
+      "seconds": 11.4,
+      "finished_at": "2026-12-14T22:00:50+00:00"
+    },
+    {
+      "pair": "langchain-weaviate",
+      "a": "t-gh-langchain-ai-langchain",
+      "b": "t-gh-weaviate-weaviate",
+      "type": "sdk",
+      "what": "LangChain writes vectors to Weaviate and searches them back",
+      "started_at": "2026-12-14T22:01:13+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "ok": false,
+      "error": "ValueError: Error during query: Query call with protocol GRPC search failed with message explorer: get class: vector search: object vector search at index circuitcheck: shard circuitcheck_eUIvep1wL1eK: index for target vector \"\" not found.",
+      "versions": {
+        "langchain-core": "1.9.5",
+        "langchain-weaviate": "0.0.8",
+        "weaviate-client": "4.25.1"
+      },
+      "seconds": 13.1,
+      "finished_at": "2026-12-14T22:01:26+00:00"
+    },
+    {
+      "pair": "langgraph-pgvector",
+      "a": "t-langgraph",
+      "b": "t-pgvector",
+      "type": "native-connector",
+      "what": "A LangGraph graph checkpoints its state to Postgres and reads it back",
+      "started_at": "2026-12-14T21:58:58+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "ran a graph and read its checkpoint back from Postgres",
+      "ok": true,
+      "versions": {
+        "langgraph": "1.3.3",
+        "langgraph-checkpoint-postgres": "3.3.0",
+        "psycopg": "3.3.10"
+      },
+      "seconds": 8.9,
+      "finished_at": "2026-12-14T21:59:07+00:00"
+    },
+    {
+      "pair": "litellm-ollama",
+      "a": "t-gh-berriai-litellm",
+      "b": "t-gh-ollama-ollama",
+      "type": "rest-api",
+      "what": "LiteLLM routes a chat completion to a local Ollama model",
+      "started_at": "2026-12-14T21:58:31+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: ready",
+      "ok": true,
+      "versions": {
+        "litellm": "1.113.4"
+      },
+      "seconds": 29.6,
+      "finished_at": "2026-12-14T21:59:00+00:00"
+    },
+    {
+      "pair": "llamaindex-chroma",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-chroma-core-chroma",
+      "type": "sdk",
+      "what": "LlamaIndex indexes documents in Chroma and retrieves them",
+      "started_at": "2026-12-14T21:58:53+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "indexed 1 document in Chroma, retrieved it",
+      "ok": true,
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-vector-stores-chroma": "0.7.0",
+        "chromadb": "1.5.9"
+      },
+      "seconds": 36.5,
+      "finished_at": "2026-12-14T21:59:30+00:00"
+    },
+    {
+      "pair": "llamaindex-docling",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-docling-project-docling",
+      "type": "sdk",
+      "what": "LlamaIndex's DoclingReader converts a document into LlamaIndex documents",
+      "started_at": "2026-12-14T22:00:24+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "converted a document into 1 LlamaIndex document(s)",
+      "ok": true,
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-readers-docling": "0.6.0"
+      },
+      "seconds": 100.7,
+      "finished_at": "2026-12-14T22:02:05+00:00"
+    },
+    {
+      "pair": "llamaindex-lancedb",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-lancedb-lancedb",
+      "type": "sdk",
+      "what": "LlamaIndex indexes documents in LanceDB and retrieves them",
+      "started_at": "2026-12-14T22:00:33+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "ok": false,
+      "error": "ModuleNotFoundError: No module named 'pandas'",
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-vector-stores-lancedb": "0.7.1"
+      },
+      "seconds": 30.0,
+      "finished_at": "2026-12-14T22:01:03+00:00"
+    },
+    {
+      "pair": "llamaindex-langchain",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-langchain-ai-langchain",
+      "type": "sdk",
+      "what": "LlamaIndex drives a LangChain LLM through its LangChainLLM wrapper",
+      "started_at": "2026-12-14T21:58:24+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "ok": false,
+      "error": "ModuleNotFoundError: No module named 'langchain.callbacks'",
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-llms-langchain": "0.10.0",
+        "langchain-core": "1.9.5"
+      },
+      "seconds": 25.7,
+      "finished_at": "2026-12-14T21:58:49+00:00"
+    },
+    {
+      "pair": "llamaindex-litellm",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-berriai-litellm",
+      "type": "sdk",
+      "what": "LlamaIndex's LiteLLM LLM completes a prompt through LiteLLM",
+      "started_at": "2026-12-14T21:58:48+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: ready.",
+      "ok": true,
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-llms-litellm": "0.8.0"
+      },
+      "seconds": 31.2,
+      "finished_at": "2026-12-14T21:59:19+00:00"
+    },
+    {
+      "pair": "llamaindex-milvus",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-milvus-io-milvus",
+      "type": "sdk",
+      "what": "LlamaIndex indexes documents in Milvus (Lite) and retrieves them",
+      "started_at": "2026-12-14T21:58:27+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "indexed 1 document in Milvus Lite, retrieved it",
+      "ok": true,
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-vector-stores-milvus": "1.3.0",
+        "pymilvus": "2.6.18"
+      },
+      "seconds": 28.6,
+      "finished_at": "2026-12-14T21:58:56+00:00"
+    },
+    {
+      "pair": "llamaindex-ollama",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-ollama-ollama",
+      "type": "sdk",
+      "what": "LlamaIndex's Ollama LLM completes a prompt on a local Ollama model",
+      "started_at": "2026-12-14T21:58:28+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: Ready. Ready to help you with any questions or tasks you hav",
+      "ok": true,
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-llms-ollama": "0.12.0"
+      },
+      "seconds": 18.5,
+      "finished_at": "2026-12-14T21:58:47+00:00"
+    },
+    {
+      "pair": "llamaindex-qdrant",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-qdrant-qdrant",
+      "type": "sdk",
+      "what": "LlamaIndex indexes documents in Qdrant and retrieves them",
+      "started_at": "2026-12-14T22:00:29+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "indexed 1 document, retrieved it",
+      "ok": true,
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-vector-stores-qdrant": "0.11.0",
+        "qdrant-client": "1.20.1"
+      },
+      "seconds": 19.3,
+      "finished_at": "2026-12-14T22:00:48+00:00"
+    },
+    {
+      "pair": "llamaindex-redis",
+      "a": "t-gh-run-llama-llama-index",
+      "b": "t-gh-redis-redis",
+      "type": "sdk",
+      "what": "LlamaIndex indexes documents in Redis and retrieves them",
+      "started_at": "2026-12-14T21:58:50+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "indexed 1 document in Redis, retrieved it",
+      "ok": true,
+      "versions": {
+        "llama-index-core": "0.14.26",
+        "llama-index-vector-stores-redis": "0.10.0"
+      },
+      "seconds": 13.9,
+      "finished_at": "2026-12-14T21:59:04+00:00"
+    },
+    {
+      "pair": "mem0-ollama",
+      "a": "t-gh-mem0ai-mem0",
+      "b": "t-gh-ollama-ollama",
+      "type": "sdk",
+      "what": "mem0 stores and searches a memory using Ollama for the LLM and embeddings, Qdrant for vectors",
+      "started_at": "2026-12-14T21:58:49+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "stored a memory and found it (1 result)",
+      "ok": true,
+      "versions": {
+        "mem0ai": "2.2.1",
+        "ollama": "0.6.5",
+        "qdrant-client": "1.20.1"
+      },
+      "seconds": 13.0,
+      "finished_at": "2026-12-14T21:59:02+00:00"
+    },
+    {
+      "pair": "onnx-onnxruntime",
+      "a": "t-gh-onnx-onnx",
+      "b": "t-gh-microsoft-onnxruntime",
+      "type": "native-connector",
+      "what": "ONNX Runtime runs a model built with the onnx library",
+      "started_at": "2026-12-14T22:00:23+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "ran an ONNX graph in ONNX Runtime: [1,2]+[3,4]=[4,6]",
+      "ok": true,
+      "versions": {
+        "onnx": "1.23.2",
+        "onnxruntime": "1.32.0"
+      },
+      "seconds": 6.2,
+      "finished_at": "2026-12-14T22:00:29+00:00"
+    },
+    {
+      "pair": "openai-ollama",
+      "a": "t-gh-openai-openai-python",
+      "b": "t-gh-ollama-ollama",
+      "type": "rest-api",
+      "what": "The OpenAI Python SDK gets a chat completion from Ollama's OpenAI-compatible API",
+      "started_at": "2026-12-14T22:01:16+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: Ready.",
+      "ok": true,
+      "versions": {
+        "openai": "3.69.0"
+      },
+      "seconds": 6.9,
+      "finished_at": "2026-12-14T22:01:23+00:00"
+    },
+    {
+      "pair": "psycopg-pgvector",
+      "a": "t-gh-psycopg-psycopg",
+      "b": "t-pgvector",
+      "type": "native-connector",
+      "what": "psycopg stores a pgvector embedding in Postgres and finds its nearest neighbour",
+      "started_at": "2026-12-14T22:00:18+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "pgvector 1.0.0: nearest-neighbour query returned the right row",
+      "ok": true,
+      "versions": {
+        "psycopg": "3.3.10"
+      },
+      "seconds": 1.8,
+      "finished_at": "2026-12-14T22:00:20+00:00"
+    },
+    {
+      "pair": "pydanticai-ollama",
+      "a": "t-gh-pydantic-pydantic-ai",
+      "b": "t-gh-ollama-ollama",
+      "type": "rest-api",
+      "what": "A Pydantic AI agent runs on a local Ollama model",
+      "started_at": "2026-12-14T22:00:29+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "replied: Ready, Qwen. I'm ready to assist you in any way I can. Pleas",
+      "ok": true,
+      "versions": {
+        "pydantic-ai-slim": "2.81.0"
+      },
+      "seconds": 10.3,
+      "finished_at": "2026-12-14T22:00:39+00:00"
+    },
+    {
+      "pair": "sklearn-onnxruntime",
+      "a": "t-gh-scikit-learn-scikit-learn",
+      "b": "t-gh-microsoft-onnxruntime",
+      "type": "data-export",
+      "what": "A scikit-learn model exported to ONNX gives the same predictions in ONNX Runtime",
+      "started_at": "2026-12-14T21:58:58+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "a scikit-learn model exported to ONNX gave identical predictions in ONNX Runtime",
+      "ok": true,
+      "versions": {
+        "scikit-learn": "1.10.0",
+        "skl2onnx": "1.21.0",
+        "onnxruntime": "1.32.0"
+      },
+      "seconds": 15.4,
+      "finished_at": "2026-12-14T21:59:13+00:00"
+    },
+    {
+      "pair": "supervision-ultralytics",
+      "a": "t-gh-roboflow-supervision",
+      "b": "t-gh-ultralytics-ultralytics",
+      "type": "sdk",
+      "what": "Supervision reads Ultralytics YOLO detections",
+      "started_at": "2026-12-14T21:58:50+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "Supervision read 5 Ultralytics detections",
+      "ok": true,
+      "versions": {
+        "ultralytics": "8.4.239",
+        "supervision": "0.33.3",
+        "torch": "2.15.0+cpu",
+        "torchvision": "0.29.2+cpu"
+      },
+      "seconds": 36.7,
+      "finished_at": "2026-12-14T21:59:27+00:00"
+    },
+    {
+      "pair": "transformers-pytorch",
+      "a": "t-gh-huggingface-transformers",
+      "b": "t-gh-pytorch-pytorch",
+      "type": "native-connector",
+      "what": "A Transformers pipeline classifies text with a small model on PyTorch",
+      "started_at": "2026-12-14T22:00:25+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "classified a sentence on PyTorch: POSITIVE",
+      "ok": true,
+      "versions": {
+        "transformers": "5.27.1",
+        "torch": "2.15.0+cpu",
+        "torchvision": "0.29.2+cpu"
+      },
+      "seconds": 51.7,
+      "finished_at": "2026-12-14T22:01:16+00:00"
+    },
+    {
+      "pair": "ultralytics-pytorch",
+      "a": "t-gh-ultralytics-ultralytics",
+      "b": "t-gh-pytorch-pytorch",
+      "type": "native-connector",
+      "what": "Ultralytics YOLO detects objects in a sample image on PyTorch",
+      "started_at": "2026-12-14T21:58:56+00:00",
+      "python": "3.12.16",
+      "runner": "Linux",
+      "run_url": "https://github.com/dataappsagency/circuit-checks/actions/runs/49402957394",
+      "note": "detected 5 objects on PyTorch (CPU)",
+      "ok": true,
+      "versions": {
+        "ultralytics": "8.4.239",
+        "torch": "2.15.0+cpu",
+        "torchvision": "0.29.2+cpu"
+      },
+      "seconds": 39.1,
+      "finished_at": "2026-12-14T21:59:35+00:00"
+    }
+  ]
+}
